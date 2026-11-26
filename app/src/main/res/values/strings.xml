@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Cassette Ink</string>
+    <string name="deck_title">TAPE DECK</string>
+    <string name="deck_subtitle">DIGITAL ILLUSTRATION WORKSTATION // V2.4</string>
+    <string name="new_canvas">NEW TAPE</string>
+    <string name="import_image">IMPORT PHOTO</string>
+    <string name="empty_deck_title">NO TAPES RECORDED</string>
+    <string name="empty_deck_hint">Initialize a fresh canvas or import an image to begin sketching.</string>
+    <string name="tool_brush">BRUSH</string>
+    <string name="tool_eraser">ERASE</string>
+    <string name="tool_smudge">SMUDGE</string>
+    <string name="tool_fill">FILL</string>
+    <string name="tool_shape">SHAPE</string>
+    <string name="tool_select">LASSO</string>
+    <string name="tool_transform">XFORM</string>
+    <string name="tool_text">TEXT</string>
+    <string name="tool_eyedropper">PICK</string>
+    <string name="layers_title">LAYER STACK</string>
+    <string name="brushes_title">BRUSH ENGINE</string>
+    <string name="chroma_title">CHROMA MODULE</string>
+    <string name="fx_title">SIGNAL FX</string>
+    <string name="export_title">EXPORT TAPE</string>
+    <string name="timelapse_title">REPLAY DECK</string>
+</resources>

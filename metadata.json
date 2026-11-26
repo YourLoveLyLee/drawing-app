@@ -1,0 +1,6 @@
+{
+  "name": "Cassette Ink",
+  "description": "Retro-tech digital drawing and illustration studio with a zero-lag bitmap layer engine, 12 procedural brushes, stroke stabilization, symmetry, blend modes, and time-lapse replay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
